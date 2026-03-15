@@ -1,0 +1,7 @@
+name = "fetch-page-mcp"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]  # 必须，linkedom 需要部分 Node 兼容层
+
+[vars]
+# 不要在这里放真实 key，用 secret 命令设置
